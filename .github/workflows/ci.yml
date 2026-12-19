@@ -16,7 +16,7 @@ jobs:
         ruby:
           - '3.1.2'
     steps:
-      - uses: actions/checkout@v2
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Set up Ruby
         uses: ruby/setup-ruby@v1
         with:
@@ -25,7 +25,7 @@ jobs:
       - name: Run the default task
         run: bundle exec rake
       - name: Archive code coverage results
-        uses: actions/upload-artifact@v2
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
-          name: code-coverage-report
+          name: code-coverage-report-${{ matrix.os }}-${{ matrix.ruby }}
           path: coverage
