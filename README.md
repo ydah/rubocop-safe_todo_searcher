@@ -1,28 +1,17 @@
-<div align="center">
-
-# RuboCop SafeTodoSearcher
+<h1 align="center">
+  <a href="https://ydah.github.io/rubocop-safe_todo_searcher/"><img src="docs/gem.svg" width="80" alt=""></a><br>
+  rubocop-safe_todo_searcher
+</h1>
 
 <p align="center">
   <a href="https://rubygems.org/gems/rubocop-safe_todo_searcher"><img src="https://img.shields.io/gem/v/rubocop-safe_todo_searcher?style=flat-square&amp;label=gem&amp;color=319e8c&amp;logo=rubygems&amp;logoColor=white" alt="RubyGems version"></a>
-  <a href="https://rubygems.org/gems/rubocop-safe_todo_searcher"><img src="https://img.shields.io/gem/dt/rubocop-safe_todo_searcher?style=flat-square&amp;label=downloads&amp;color=4d69af" alt="Total RubyGems downloads"></a>
   <a href="rubocop-safe_todo_searcher.gemspec"><img src="https://img.shields.io/badge/Ruby-2.6%2B-cc342d?style=flat-square&amp;logo=ruby&amp;logoColor=white" alt="Ruby &gt;= 2.6.0"></a>
   <a href="https://github.com/ydah/rubocop-safe_todo_searcher/actions/workflows/ci.yml"><img src="https://img.shields.io/github/actions/workflow/status/ydah/rubocop-safe_todo_searcher/ci.yml?style=flat-square&amp;branch=main&amp;label=CI" alt="CI status"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-356aa0?style=flat-square" alt="MIT license"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/ydah/rubocop-safe_todo_searcher/actions/workflows/codeql.yml"><img src="https://img.shields.io/github/actions/workflow/status/ydah/rubocop-safe_todo_searcher/codeql.yml?style=flat-square&amp;branch=main&amp;label=CodeQL" alt="CodeQL status"></a>
-  <a href="https://www.rubydoc.info/gems/rubocop-safe_todo_searcher/0.1.3"><img src="https://img.shields.io/badge/documentation-reference-317a66?style=flat-square" alt="Documentation"></a>
-  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/changelog-history-626b80?style=flat-square" alt="Changelog"></a>
-  <a href="https://github.com/ydah/rubocop-safe_todo_searcher/issues"><img src="https://img.shields.io/github/issues/ydah/rubocop-safe_todo_searcher?style=flat-square&amp;label=issues" alt="Open issues"></a>
-  <a href="https://codeclimate.com/github/ydah/rubocop-safe_todo_searcher/maintainability"><img src="https://api.codeclimate.com/v1/badges/38a1dd096ef8135421af/maintainability" alt="Maintainability"></a>
+  <a href="https://ydah.github.io/rubocop-safe_todo_searcher/">Website</a> · <a href="#installation">Installation</a> · <a href="#usage">Usage</a>
 </p>
-
-<p align="center">
-  <a href="#installation">Installation</a> · <a href="#usage">Usage</a> · <a href="#development">Development</a> · <a href="#contributing">Contributing</a> · <a href="#license">License</a>
-</p>
-
-</div>
 
 Search `rubocop_todo.yml` to see if there are any cop that can be resolved with auto correct.\
 If you want to know if the pending remarks in your `rubocop_todo.yml`can be deleted automatically, please use it.
