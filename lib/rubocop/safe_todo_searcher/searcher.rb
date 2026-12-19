@@ -9,6 +9,8 @@ module RuboCop
     class Searcher
       include Analysis
 
+      RUBOCOP_TODO_YML = '.rubocop_todo.yml'
+
       class << self
         def call(only_safe:)
           new(only_safe:).call
@@ -28,17 +30,15 @@ module RuboCop
 
       private
 
-      RUBOCOP_TODO_YML = '.rubocop_todo.yml'
-
       def generate_results
         File.exist?(RUBOCOP_TODO_YML) ? parse : "#{RUBOCOP_TODO_YML} does not exist"
       end
 
       def parse
-        File.open(RUBOCOP_TODO_YML, 'r') { |f| YAML.safe_load(f) }&.map do |key|
+        File.open(RUBOCOP_TODO_YML, 'r') { |f| YAML.safe_load(f) }&.filter_map do |key|
           cop = Cop.new(key:)
           "#{key.first}\n" if support_autocorrect?(cop:, only_safe: @only_safe)
-        end&.compact
+        end
       end
 
       def generate_header
